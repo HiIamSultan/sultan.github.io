@@ -31,6 +31,27 @@
 
             <div class="journal">
                 <div class="journal-header">
+                    <h2>Transfer Learning Frameworks for 3D Packaging Structures</h2>
+                </div>
+            
+                <p class="authors">
+                    This project presents the development of a data-efficient machine learning (ML) framework integrating Transfer Learning (TL) and Bayesian Optimization (BO) to accelerate electromagnetic (EM) modeling and signal integrity (SI) analysis of advanced 3D packaging structures. Conventional full-wave electromagnetic simulations impose substantial computational costs, particularly when exploring complex interconnect geometries for heterogeneous integration and high-performance computing (HPC) applications. To overcome the limitations of conventional topology-specific surrogate models, the proposed framework enables knowledge transfer across different interconnect topologies, geometric configurations, and material systems, significantly reducing the dependence on expensive electromagnetic simulation data.
+                </p>
+            
+                <p class="authors">
+                    The framework integrates Gaussian Process (GP)-guided Bayesian Optimization for automated neural network architecture search and hyperparameter optimization, eliminating the need for manual feature extraction and trial-and-error model development. A customized adapter-based transfer learning architecture incorporates input space unification through masking and zero-padding to accommodate dimensional discrepancies between source and target design spaces. By preserving pretrained backbone weights and introducing lightweight trainable adapter modules, the framework captures topology-specific electromagnetic characteristics without compromising previously learned knowledge. The implementation leverages PyTorch for neural network development, ANSYS HFSS for full-wave electromagnetic simulations, and Latin Hypercube Sampling (LHS) for systematic design space sampling.
+                </p>
+            
+                <p class="authors">
+                    The framework was validated through two representative case studies: knowledge transfer from a 6-layer to a 12-layer Plated Through-Hole (PTH) via structure and from a SATA connector interface to a PCIe connector interface. For the via structures, the proposed approach achieved approximately 97% test accuracy in predicting broadband insertion loss (S<sub>21</sub>) up to 20 GHz using only 25% of the target training dataset. For the connector interfaces, the framework demonstrated improved prediction accuracy for both frequency-domain S-parameters and Time Domain Reflectometry (TDR) responses, increasing TDR prediction accuracy from 58% to 83% with only 50 training samples. Overall, the project demonstrated a fourfold reduction in training data requirements while maintaining comparable predictive accuracy, establishing a scalable foundation for reusable electromagnetic surrogate models, accelerated design space exploration, and intelligent electronic design automation (EDA) for next-generation semiconductor packaging.
+                </p>
+            
+                <p class="authors">
+                    This research was conducted in collaboration with Pennsylvania State University, IBM, and Hewlett Packard Enterprise (HPE), and was published and presented at the 2026 IEEE 76th Electronic Components and Technology Conference (ECTC).
+                </p>
+            </div>
+            <div class="journal">
+                <div class="journal-header">
                     <h2>1.3 GHz Low Noise Amplifier (LNA) Design & Implementation</a></h2>
                 </div>
                 <p class="authors">

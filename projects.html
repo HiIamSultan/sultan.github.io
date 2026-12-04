@@ -31,6 +31,28 @@
 
             <div class="journal">
                 <div class="journal-header">
+                    <h2>Design of Integrated Voltage Regulators</h2>
+                </div>
+            
+                <p class="authors">
+                    This project presents the development of a machine learning (ML) framework, Net2Pareto, for accelerated design space exploration and optimization of high-conversion-ratio Integrated Voltage Regulators (IVRs) targeting vertical power delivery in artificial intelligence (AI) and high-performance computing (HPC) systems. The investigation focuses on a Gallium Nitride (GaN)-based three-phase Series-Capacitor Buck (SCB) converter operating at a switching frequency of 5 MHz with a 12 V to 1 V conversion ratio. The converter leverages Zero-Voltage Switching (ZVS) at the continuous-discontinuous conduction mode boundary to minimize switching losses while enabling passive component miniaturization for heterogeneous integration within a multilayer glass substrate. To overcome the computational bottlenecks associated with conventional SPICE-based transient simulations, the proposed framework enables simultaneous optimization of circuit components and package interconnect parasitics through a generative waveform surrogate.
+                </p>
+            
+                <p class="authors">
+                    The framework integrates a Graph Transformer-based neural network with a Reinforcement Learning (RL) optimizer to establish an automated netlist-to-Pareto-front design methodology. Circuit netlists are systematically parsed into graph representations comprising adjacency matrices, node masks, and component parameter matrices. The surrogate architecture combines topology-aware graph attention mechanisms with parallel Multilayer Perceptrons (MLPs) to capture electrical connectivity, component characteristics, and package-level parasitic interactions. Through dedicated prediction heads, the model simultaneously generates 32 steady-state voltage and current waveforms, each containing 400 temporal samples, in a single forward pass. These waveforms enable ZVS verification and physics-based calculations of conduction, gate-drive, passive component, and package interconnect losses. The RL optimizer subsequently utilizes the surrogate as its environment to identify Pareto-optimal design configurations by maximizing power conversion efficiency while minimizing component footprint, represented by the number of parallel GaN switch and capacitor dies.
+                </p>
+            
+                <p class="authors">
+                    Validated against high-fidelity SPICE simulations, the proposed surrogate accurately captures high-frequency switching transients and critical waveform characteristics governing soft-switching conditions. The framework explores a 42-dimensional design space comprising approximately 1.56 &times; 10<sup>26</sup> possible configurations, evaluating 30,000 candidate designs with an individual surrogate evaluation time of approximately 6.5 milliseconds. The proposed methodology reduces the computational time for design space exploration from an estimated 74 days using conventional SPICE simulations to approximately one hour following the initial dataset generation and surrogate training. The highest-efficiency design achieved a predicted power conversion efficiency of 88.70%, closely matching the SPICE-validated efficiency of 88.26%, while utilizing seven GaN switches and nineteen capacitor dies. Furthermore, the framework identifies dominant power loss mechanisms and provides quantitative design directions toward achieving efficiencies exceeding 90%, establishing a scalable foundation for AI-driven circuit-package co-optimization and next-generation integrated vertical power delivery architectures.
+                </p>
+            
+                <p class="authors">
+                    This research was supported by the Center for Heterogeneous Integration of Micro Electronic Systems (CHIMES), a center in JUMP 2.0, a Semiconductor Research Corporation (SRC) program sponsored by DARPA. The work was presented at the 2026 IEEE 35th Conference on Electrical Performance of Electronic Packaging and Systems (EPEPS).
+                </p>
+            </div>
+            
+            <div class="journal">
+                <div class="journal-header">
                     <h2>Transfer Learning Frameworks for 3D Packaging Structures</h2>
                 </div>
             
